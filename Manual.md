@@ -37,7 +37,7 @@ mkdir -p model result
 
 ## python
 
-For Linux / Mac users, open the terminal to the "libodm" directory, and type `make` to build the shared library "libodm.so". Fow Windows users, the binary "libodm.dll" has already been available in the "windows" directory. To rebuild it via MinGW, open the visual studio terminal to the "libodm" directory, and type `mingw32-make`.
+For Linux / Mac users, open the terminal to the "libodm" directory, and type `make` to build the shared library "libodm.so". For Windows users, the binary "libodm.dll" has already been available in the "windows" directory. To rebuild it via MinGW, open the visual studio terminal to the "libodm" directory, and type `mingw32-make`.
 
 You can find a demo file in the "python" directory.
 
